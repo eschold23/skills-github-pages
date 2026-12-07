@@ -6,5 +6,5 @@ title: Welcome to my blog!
 2. test 2
 3. test 3
 
--[] Be awesome
--[x] Yes
+-[x] Be awesome
+-[] Yes
